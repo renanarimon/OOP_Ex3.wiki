@@ -13,6 +13,8 @@
 ![image](https://user-images.githubusercontent.com/77111035/147149017-690baeec-d14a-44d4-8ea5-6835efd3376b.png)
 #### compering of shortest path from 0 to 5:
 ![image](https://user-images.githubusercontent.com/77111035/147149036-2410fc55-cc3c-4bf4-9e8c-ed190fb9158f.png)
+### Compering algorithms on graph of 1,000 nodes:
+![image](https://user-images.githubusercontent.com/77111035/147151081-30c754b1-a64a-4487-a830-d6314609990e.png)
  
 
 
