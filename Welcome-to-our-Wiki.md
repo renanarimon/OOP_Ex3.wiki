@@ -1,3 +1,4 @@
+# Directed Weighted Graph in Python
 ### This Wiki page introduces a comparative report of running time 
 ##### Computer details:
 - Installed RAM	12.0 GB 
@@ -5,7 +6,7 @@
 - Product ID	00326-30000-00001-AA444
 - System type	64-bit operating system, x64-based processor
 ##### compering:
- ![image](https://user-images.githubusercontent.com/77111035/147143880-f6655bd5-afb5-4059-a081-9d6d5e13aeab.png)
+  ![image](https://user-images.githubusercontent.com/77111035/147145009-8e32e57e-219c-4fbc-83a7-5d2b411f3ed4.png)
  
 
 
